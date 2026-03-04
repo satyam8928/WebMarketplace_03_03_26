@@ -1,0 +1,23 @@
+@model IEnumerable<WebMarketplace.Models.Template>
+
+<h2>Templates</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Price</th>
+            <th>Category</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model)
+{
+        <tr>
+            <td>@item.Title</td>
+            <td>@item.Price</td>
+            <td>@item.Category.Name</td>
+        </tr>
+}
+    </tbody>
+</table>
